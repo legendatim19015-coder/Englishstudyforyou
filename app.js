@@ -1,14 +1,21 @@
 // ===== СБОРКА ДАННЫХ ИЗ window.MODULES =====
-// Каждый файл data/8-mX.js кладёт свой модуль в window.MODULES.
+// Ключи модулей вида "8-m1", "5-m2" и т.д. Группируем по классу.
 const DATA = (() => {
   const mods = window.MODULES || {};
-  const keys = Object.keys(mods).sort((a, b) => a.localeCompare(b, undefined, { numeric: true }));
-  if (!keys.length) return [];
-  return [{
-    id: "8",
-    name: "8 класс (Spotlight)",
-    modules: keys.map(k => ({ id: k, name: mods[k].name, lessons: mods[k].lessons }))
-  }];
+  const byClass = {};
+  Object.keys(mods).forEach(key => {
+    const classId = key.split('-')[0];
+    if (!byClass[classId]) byClass[classId] = [];
+    byClass[classId].push({ id: key, name: mods[key].name, lessons: mods[key].lessons });
+  });
+  const classNames = { "5": "5 класс", "6": "6 класс", "7": "7 класс", "8": "8 класс (Spotlight)" };
+  return Object.keys(byClass)
+    .sort((a, b) => Number(a) - Number(b))
+    .map(classId => ({
+      id: classId,
+      name: classNames[classId] || (classId + " класс"),
+      modules: byClass[classId].sort((a, b) => a.id.localeCompare(b.id, undefined, { numeric: true }))
+    }));
 })();
 
 // ===== УТИЛИТЫ =====
@@ -135,7 +142,7 @@ function pickLetterIndex(word){
 // ===== РЕНДЕР =====
 function render(){
   if (!DATA.length){
-    app.innerHTML = '<div class="card"><h2>Данные пока не подключены</h2><p class="muted">Файлы data/8-m1.js … data/8-m6.js ещё не добавлены.</p></div>';
+    app.innerHTML = '<div class="card"><h2>Данные пока не подключены</h2><p class="muted">Файлы data/8-m1.js … data/8-m8.js ещё не добавлены.</p></div>';
     return;
   }
   if (state.view === 'home') renderHome();
