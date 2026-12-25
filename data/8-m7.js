@@ -1,0 +1,188 @@
+window.MODULES = window.MODULES || {};
+window.MODULES["8-m7"] = {
+  name: "Module 7",
+  lessons: [
+    { id: "8-7a", name: "7a", words: [
+      {en:"affect", ru:"влиять"},
+      {en:"beyond", ru:"помимо, свыше того"},
+      {en:"complete", ru:"заканчивать, завершать"},
+      {en:"connect", ru:"соединять(ся)"},
+      {en:"cope (with)", ru:"справляться (с)"},
+      {en:"deal (with)", ru:"иметь дело (с)"},
+      {en:"deny", ru:"отрицать, отвергать"},
+      {en:"divide", ru:"делить, разделять"},
+      {en:"download", ru:"загружать"},
+      {en:"edit", ru:"редактировать"},
+      {en:"essential", ru:"необходимый, существенный"},
+      {en:"extension", ru:"продление"},
+      {en:"fast-paced", ru:"идущий быстрыми шагами, быстро развивающийся"},
+      {en:"file", ru:"файл, документ"},
+      {en:"gadget", ru:"электронное устройство, прибор"},
+      {en:"gain", ru:"получать, приобретать"},
+      {en:"games console", ru:"игровая приставка"},
+      {en:"impact", ru:"влияние"},
+      {en:"install", ru:"устанавливать"},
+      {en:"multi-tasking", ru:"выполнение нескольких задач одновременно"},
+      {en:"occasionally", ru:"время от времени"},
+      {en:"reflect", ru:"размышлять, раздумывать"},
+      {en:"screen", ru:"экран"},
+      {en:"simultaneously", ru:"одновременно"},
+      {en:"stuck", ru:"застрявший"},
+      {en:"text", ru:"писать сообщение (на мобильном телефоне)"}
+    ]},
+    { id: "8-7a-phr", name: "7a · Фразы", words: [
+      {en:"be fixed on", ru:"уставиться на что-либо (о глазах)"},
+      {en:"chat online", ru:"беседовать онлайн"},
+      {en:"come to a head", ru:"достигнуть критической стадии"},
+      {en:"face-to-face", ru:"глазу на глаз, лицом к лицу"},
+      {en:"on a daily basis", ru:"изо дня в день, повседневно"},
+      {en:"tell sb off", ru:"отчитывать кого-либо"}
+    ]},
+    { id: "8-7b", name: "7b", words: [
+      {en:"certificate", ru:"аттестат"},
+      {en:"contradict", ru:"противоречить, опровергать"},
+      {en:"degree", ru:"учёная степень"},
+      {en:"graffiti", ru:"граффити, рисунки на стенах"},
+      {en:"mark", ru:"ставить отметку (оценку), отмечать"},
+      {en:"oral", ru:"устный"},
+      {en:"revise", ru:"повторять"},
+      {en:"test", ru:"анализ; контрольная, экзамен"},
+      {en:"timetable", ru:"расписание"}
+    ]},
+    { id: "8-7b-phr", name: "7b · Фразы", words: [
+      {en:"come up", ru:"попадаться"},
+      {en:"entrance exam", ru:"вступительный экзамен"},
+      {en:"let sb down", ru:"подводить"},
+      {en:"mess up", ru:"провалить, испортить"},
+      {en:"report card", ru:"табель успеваемости"},
+      {en:"that's the spirit!", ru:"ну и выдержка!"},
+      {en:"to retake an examination", ru:"пересдавать экзамен"}
+    ]},
+    { id: "8-7c", name: "7c", words: [
+      {en:"cheat", ru:"обманывать, списывать (на экзамене)"},
+      {en:"deduction", ru:"умозаключение, вывод"},
+      {en:"forbidden", ru:"запретный, запрещённый"},
+      {en:"headmaster", ru:"директор школы"},
+      {en:"obliged", ru:"обязанный, благодарный"},
+      {en:"ordinary", ru:"обыкновенный"},
+      {en:"opportunity", ru:"возможность"},
+      {en:"oversleep", ru:"проспать"},
+      {en:"skill", ru:"мастерство, опыт, умение"},
+      {en:"wide range", ru:"широкий ассортимент, большой выбор"}
+    ]},
+    { id: "8-7c-phr", name: "7c · Фразы", words: [
+      {en:"attend classes/school", ru:"посещать уроки/школу"},
+      {en:"be accepted", ru:"быть принятым"},
+      {en:"do the washing up", ru:"мыть посуду"},
+      {en:"performing arts", ru:"исполнительские виды искусства"},
+      {en:"show business", ru:"индустрия развлечений"}
+    ]},
+    { id: "8-7d", name: "7d", words: [
+      {en:"bark", ru:"кора"},
+      {en:"broadcast (n)", ru:"радио- или телепередача, программа"},
+      {en:"broadcast (v)", ru:"вести передачу, передавать в новостях, по радио"},
+      {en:"chipped", ru:"наструганный, нарезанный мелкими кусочками"},
+      {en:"coax", ru:"уговаривать"},
+      {en:"coverage", ru:"давать репортаж"},
+      {en:"director", ru:"режиссёр (в театре, кино)"},
+      {en:"drain", ru:"осушать, откачивать воду"},
+      {en:"editor", ru:"редактор"},
+      {en:"host", ru:"вести радио- или телепрограмму"},
+      {en:"newsreader", ru:"диктор, ведущий выпуска новостей"},
+      {en:"paper mill", ru:"целлюлозно-бумажная фабрика"},
+      {en:"presentation", ru:"презентация, показ, представление"},
+      {en:"presenter", ru:"ведущий"},
+      {en:"pressure cooker", ru:"скороварка"},
+      {en:"producer", ru:"продюсер"},
+      {en:"pulp", ru:"бесформенная масса"},
+      {en:"reporter", ru:"репортёр"},
+      {en:"review", ru:"обзор"},
+      {en:"restless", ru:"возбуждённый, беспокойный"},
+      {en:"roam", ru:"бродить"},
+      {en:"sitcom", ru:"комедийное шоу, комедийный сериал"},
+      {en:"spray", ru:"распылять"}
+    ]},
+    { id: "8-7d-phr", name: "7d · Фразы", words: [
+      {en:"breaking news", ru:"горячие новости, экстренное сообщение"},
+      {en:"give an injection", ru:"делать укол"},
+      {en:"on air", ru:"в прямом эфире"},
+      {en:"on one's own", ru:"самостоятельно"},
+      {en:"peak season", ru:"сезон максимальной нагрузки (товарооборота)"},
+      {en:"prime time", ru:"лучшее эфирное время"},
+      {en:"rush hour", ru:"час пик"},
+      {en:"sound engineer", ru:"звукорежиссёр"}
+    ]},
+    { id: "8-7e", name: "7e", words: [
+      {en:"access", ru:"доступ, возможность"},
+      {en:"commute", ru:"ежедневно ездить в школу (на работу, на учёбу)"},
+      {en:"contract", ru:"сравнивать, противопоставлять"},
+      {en:"development", ru:"развитие, усовершенствование"},
+      {en:"drawback", ru:"недостаток, помеха, препятствие"},
+      {en:"high-tech", ru:"высокотехнологичный"},
+      {en:"inaccurate", ru:"неточный, неверный, некорректный"},
+      {en:"interactive", ru:"интерактивный, в Интернете"},
+      {en:"online", ru:"в сети"},
+      {en:"storyline", ru:"сюжетная линия"},
+      {en:"tool", ru:"средство, инструмент"},
+      {en:"violent", ru:"жестокий"}
+    ]},
+    { id: "8-7e-phr", name: "7e · Фразы", words: [
+      {en:"advantages and disadvantages", ru:"плюсы и минусы, преимущества и недостатки"},
+      {en:"at one's own pace", ru:"в своём темпе"},
+      {en:"bear in mind", ru:"иметь в виду"},
+      {en:"for instance", ru:"например, к примеру"},
+      {en:"get the most from", ru:"получить как можно больше от"}
+    ]},
+    { id: "8-7f", name: "7f", words: [
+      {en:"in addition", ru:"вдобавок, к тому же"},
+      {en:"no doubt", ru:"без сомнения"},
+      {en:"advertisement", ru:"реклама"},
+      {en:"announcement", ru:"объявление, сообщение"},
+      {en:"bully", ru:"задирать, издеваться"},
+      {en:"distribute", ru:"распределять, распространять"},
+      {en:"educate", ru:"воспитывать, давать образование"},
+      {en:"hurt", ru:"обижать, причинять боль"},
+      {en:"instruction", ru:"инструкция"},
+      {en:"mood", ru:"настроение"},
+      {en:"rest", ru:"передавать письменный экзамен"},
+      {en:"reveal", ru:"разоблачать, раскрывать"},
+      {en:"temper", ru:"нрав, характер"},
+      {en:"tolerate", ru:"терпеть, выносить"},
+      {en:"unacceptable", ru:"неприемлемый"}
+    ]},
+    { id: "8-7f-phr", name: "7f · Фразы", words: [
+      {en:"a curse or a blessing", ru:"проклятие или благо"},
+      {en:"care for", ru:"любить"},
+      {en:"call sb names", ru:"обзывать, дразнить, давать прозвище"},
+      {en:"catch up with", ru:"нагнать (упущенное), догнать"}
+    ]},
+    { id: "8-cc7", name: "Culture Corner 7", words: [
+      {en:"contain", ru:"содержать, вмещать"},
+      {en:"found", ru:"основывать (поселение, город)"},
+      {en:"humanity", ru:"человечество, гуманитарные науки"},
+      {en:"leading", ru:"ведущий, главный"},
+      {en:"medieval", ru:"средневековый"},
+      {en:"precious", ru:"ценный, дорогой"},
+      {en:"prestigious", ru:"престижный, авторитетный"},
+      {en:"survive", ru:"выживать"},
+      {en:"wealthy", ru:"состоятельный, богатый"}
+    ]},
+    { id: "8-cc7-phr", name: "Culture Corner 7 · Фразы", words: [
+      {en:"be in existence", ru:"существовать"},
+      {en:"graduate from", ru:"оканчивать (высшее учебное заведение)"},
+      {en:"have in common", ru:"иметь общее"}
+    ]},
+    { id: "8-ict", name: "Across the Curriculum: ICT", words: [
+      {en:"consequence", ru:"последствие"},
+      {en:"copyrighted", ru:"охраняемый авторским правом"},
+      {en:"copyright", ru:"авторское право"},
+      {en:"device", ru:"устройство"},
+      {en:"handle", ru:"обрабатывать (данные)"},
+      {en:"hardware", ru:"комплектующие части для компьютера"},
+      {en:"network", ru:"сеть (информационная)"},
+      {en:"overuse", ru:"чрезмерно использовать, злоупотреблять"},
+      {en:"password", ru:"пароль"},
+      {en:"plagiarism", ru:"плагиат, заимствование чужого"}
+    ]}
+  ]
+};
